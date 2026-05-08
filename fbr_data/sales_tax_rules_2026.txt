@@ -1,0 +1,25 @@
+# FBR SALES TAX RULES AND RATES - FISCAL YEAR 2025-2026
+
+## 1. STANDARD SALES TAX (GST)
+The standard rate of Sales Tax for all taxable goods supplied or imported into Pakistan is 18%.
+- Applies to: All registered businesses and commercial imports.
+- Legal Reference: Sales Tax Act 1990, Section 3.
+
+## 2. FURTHER TAX (FOR UNREGISTERED BUYERS)
+In addition to the standard 18% tax, a "Further Tax" is applicable if the buyer is not registered (Non-Filer / Not on ATL).
+- Rate: 4%
+- Total Effective Tax for Unregistered Buyers: 22% (18% Standard + 4% Further Tax).
+- Exemptions from Further Tax: Electricity/Gas for domestic consumers, second-hand clothes, and specific zero-rated items.
+
+## 3. SALES TAX ON SERVICES (ICT & PROVINCIAL)
+- Islamabad Capital Territory (ICT): 15% (Standard)
+- IT and IT Enabled Services: 5% (Reduced rate, no input tax credit allowed).
+- Restaurants (Card Payments): 8%
+- Restaurants (Cash Payments): 15%
+
+## 4. WITHHOLDING TAX (SALES TAX)
+- Purchases from Unregistered Persons: The purchaser (if a withholding agent) must withhold 10% of the total purchase-related expenditure if the seller is not registered.
+
+## 5. PENALTIES FOR NON-COMPLIANCE
+- Failure to integrate with FBR POS system: PKR 500,000 fine or sealing of premises.
+- Late Filing: Surcharge of PKR 1,000 for individuals and PKR 10,000 for companies to regain 'Active' status.
